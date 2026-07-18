@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#263522" />
+  <meta name="description" content="Unofficial Drill Sergeant Academy preparation guide." />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>DSA Guide</title>
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-button" id="backButton" aria-label="Go back">←</button>
+    <div>
+      <p class="eyebrow">UNOFFICIAL PREPARATION GUIDE</p>
+      <h1 id="pageTitle">DSA Guide</h1>
+    </div>
+    <button class="icon-button" id="themeButton" aria-label="Toggle dark mode">◐</button>
+  </header>
+
+  <main id="app"></main>
+
+  <nav class="bottom-nav" aria-label="Primary navigation">
+    <button data-route="home" class="active"><span>⌂</span>Home</button>
+    <button data-route="checklist"><span>✓</span>Checklist</button>
+    <button data-route="study"><span>▤</span>Study</button>
+    <button data-route="tips"><span>★</span>Tips</button>
+  </nav>
+
+  <template id="home-template">
+    <section class="hero">
+      <div class="hero-badge">DSA</div>
+      <div>
+        <p class="eyebrow">PREPARE • PERFORM • LEAD</p>
+        <h2>Know what to expect before you arrive.</h2>
+        <p>Practical guidance for candidates preparing for the Drill Sergeant Academy.</p>
+      </div>
+    </section>
+
+    <section class="quick-status">
+      <div><strong id="progressText">0%</strong><span>Packing complete</span></div>
+      <div><strong>8</strong><span>Guide sections</span></div>
+      <div><strong>Offline</strong><span>Designed to work anywhere</span></div>
+    </section>
+
+    <section>
+      <div class="section-heading">
+        <h3>Explore the guide</h3>
+        <span>Tap a section</span>
+      </div>
+      <div class="card-grid" id="homeCards"></div>
+    </section>
+
+    <section class="notice">
+      <strong>Important</strong>
+      <p>This prototype is an unofficial guide. Official academy instructions, welcome letters, policies, and cadre guidance always take priority.</p>
+    </section>
+  </template>
+
+  <template id="list-template">
+    <section class="page-intro">
+      <p class="eyebrow" id="sectionEyebrow"></p>
+      <h2 id="sectionTitle"></h2>
+      <p id="sectionDescription"></p>
+    </section>
+    <div id="sectionContent"></div>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
